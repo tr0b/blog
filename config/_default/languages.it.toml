@@ -1,7 +1,7 @@
-languageCode = "it"
-languageName = "Italiano"
+locale = "it"
+label = "Italiano"
 weight = 4
-title = "Il mio blog"
+title = "Non Thomas"
 
 [params]
   displayName = "IT"
@@ -13,10 +13,10 @@ title = "Il mio blog"
   # description = "My awesome website"
   # copyright = "Copy, _right?_ :thinking_face:"
 
-[author]
+[params.author]
   name = "Thomas"
   image = "img/ancient_ferret.png"
-  headline = "Ciao! Sono un poliglota e amo gli sport. Anche, sono un ingheniero informatico. Me piaciono le avventure e imparare cose nuove."
+  headline = "Ciao! Sono un poliglota e me piaciono gli sport. Anche, sono un ingheniero informatico. Me piaciono le avventure e imparare cose nuove."
   bio = "Ingheniero informatico, poliglota amante degli sport! Domande aziendale inviarli al mio email sul mio profilo."
   links = [
       { email = "mailto:trobin0000@gmail.com" },
@@ -40,7 +40,7 @@ title = "Il mio blog"
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
 #     { lastfm = "https://lastfm.com/user/username" },
-      { linkedin = "https://www.linkedin.com/in/thomas-robinson-386557193/" },
+      { linkedin = "https://www.linkedin.com/in/robinson-thomas/" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
 #     { microsoft = "https://www.microsoft.com/" },

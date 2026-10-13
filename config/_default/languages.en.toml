@@ -1,7 +1,7 @@
-languageCode = "en"
-languageName = "English"
+locale = "en"
+label = "English"
 weight = 2
-title = "My blog"
+title = "No Thomas"
 
 [params]
   displayName = "EN"
@@ -13,13 +13,14 @@ title = "My blog"
   # description = "My blog where I write stuff"
   # copyright = "Copy, _right?_ :thinking_face:"
 
-[author]
+[params.author]
   name = "Thomas"
   image = "img/ancient_ferret.png"
   headline = "Nice to meet'cha! I'm a polyglot and I love sports. Also I'm a software engineer. I love adventures and learning new things."
-  bio = "Software Engineer, polyglot and I also love sports! Business inquiries to the email attached in my profile."
+  bio = "Solopreneur, polyglot and I also love sports! Business inquiries to the email attached in my profile."
   links = [
       { email = "mailto:trobin0000@gmail.com" },
+      { rss = "/index.xml" },
       { link = "https://tr0b.github.io/portfolio/" },
 #     { amazon = "https://www.amazon.com/hz/wishlist/ls/wishlist-id" },
 #     { apple = "https://www.apple.com" },
@@ -40,7 +41,7 @@ title = "My blog"
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
 #     { lastfm = "https://lastfm.com/user/username" },
-      { linkedin = "https://www.linkedin.com/in/thomas-robinson-386557193/" },
+      { linkedin = "https://www.linkedin.com/in/robinson-thomas/" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
 #     { microsoft = "https://www.microsoft.com/" },

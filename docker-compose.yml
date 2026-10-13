@@ -1,8 +1,9 @@
 services:
   server:
       image: hugomods/hugo:latest
-      command: hugo server --port 1314 --bind 0.0.0.0
+      command: hugo server --port 1314 --bind 0.0.0.0 --logLevel debug
       volumes:
-        - ".:/src"
+        - $PWD:/src
+        - $HOME/hugo_cache:/tmp/hugo_cache
       ports:
         - "1314:1314"

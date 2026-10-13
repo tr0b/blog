@@ -1,7 +1,7 @@
-languageCode = "es"
-languageName = "Español"
+locale = "es"
+label = "Español"
 weight = 1
-title = "Mi blog personal"
+title = "No Thomas"
 
 [params]
   displayName = "ES"
@@ -13,7 +13,7 @@ title = "Mi blog personal"
   # description = "Mi blog donde escribo."
   # copyright = "Copy, _right?_ :thinking_face:"
 
-[author]
+[params.author]
   name = "Thomas"
   image = "img/ancient_ferret.png"
   headline = "¡Pura vida! Soy un poliglota y amo los deportes. Tambien soy informatico. Me gustan las aventuras y aprender cosas nuevas."
@@ -40,7 +40,7 @@ title = "Mi blog personal"
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
 #     { lastfm = "https://lastfm.com/user/username" },
-      { linkedin = "https://www.linkedin.com/in/thomas-robinson-386557193/" },
+      { linkedin = "https://www.linkedin.com/in/robinson-thomas/" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
 #     { microsoft = "https://www.microsoft.com/" },

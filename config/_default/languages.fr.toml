@@ -1,7 +1,7 @@
-languageCode = "fr"
-languageName = "Français"
+locale = "fr"
+label = "Français"
 weight = 3
-title = "Mon site Internet"
+title = "No Thomas"
 
 [params]
   displayName = "FR"
@@ -13,7 +13,7 @@ title = "Mon site Internet"
   # description = "My awesome website"
   # copyright = "Copy, _right?_ :thinking_face:"
 
-[author]
+[params.author]
   name = "Thomas"
   image = "img/ancient_ferret.png"
   headline = "Cou cou ! Je suis un polyglot qu'aime des sports. Aussi, je suis un informaticien. J'aime faire des adventures et apprendre des choses nouveaux."
@@ -40,7 +40,7 @@ title = "Mon site Internet"
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
 #     { lastfm = "https://lastfm.com/user/username" },
-      { linkedin = "https://www.linkedin.com/in/thomas-robinson-386557193/" },
+      { linkedin = "https://www.linkedin.com/in/robinson-thomas/" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
 #     { microsoft = "https://www.microsoft.com/" },
