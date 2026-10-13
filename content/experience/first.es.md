@@ -17,7 +17,7 @@ Decidí encender mi computadora esa misma noche. Misma rutina que venia siguiend
 
 La semana acabo y `Zucchini` murió, tuvo que ser puesta a dormir a causa de su enfermedad en los riñones. Si no había tocado ya fondo - Pensé - entonces creo que ya toque el fondo del mar esta vez. Mentiría si digo que en ese momento ya había perdido toda esperanza. Simbólicamente, tome la navaja y di adiós a mi cabello, como para dar un nuevo inicio.
 
-Sin yo saber, esto marcaría un periodo en donde comenzaría a sufrir bastante caída de cabello por la alopecia y el estrés, si tan solo hubiera querido un poco mas a mi melena :^). Y aun se vendrían más sorpresas para esa tarde sombría. Acabando la ducha y auto convenciéndome de que había presionado el botón de reiniciar, observe llegar a mi buzón un correo que me trajo incertidumbre una primera entrevista en una compañía llamada SchoolMint. 
+Sin yo saber, esto marcaría un periodo en donde comenzaría a sufrir bastante caída de cabello por la alopecia y el estrés, si tan solo hubiera querido un poco mas a mi melena :^). Y aun se vendrían más sorpresas para esa tarde sombría. Acabando la ducha y autoconvenciéndome de que había presionado el botón de reiniciar, observe llegar a mi buzón un correo que me trajo incertidumbre una primera entrevista en una compañía llamada SchoolMint. 
 
 Pasaron los días y me encontraba entre taciturno y animoso, consciente de que la pandemia cambiaría el mercado laboral para siempre para más mal que bien, o eso pensaba. Debatía entre si comprar una webcam, o escuchar a mis inseguridades y esconder esta pinta [5] detrás de las letritas blancas de Zoom. Me fui por la segunda opción y procedí a unirme a la llamada.
 

@@ -3,7 +3,7 @@ title: "Japan Trip: Arrival at Haneda, tasty Teishoku, Shinjuku Express & Toyoko
 date: 2024-09-03
 description: A glimpse of Migration and Customs at Haneda along with a trip around Nakano and the tastiness of Japan's food concluding with an Express tour of Shinjuku highlighting the different sub-cultures thriving in the neon city streets.
 summary: "After a long overhaul from Newark to Haneda airport, the land of the rising sun turns into a great cultural experience even for the most veteran travellers. Learn interesting facts about the established socio-cultural trends from the neon city combined with endless places to visit in this beautiful city."
-tags: ["japan", "teishoku", "shinjuku", "toyoko", "kids", "epidemic", "haneda", "neon", "babsi", "christiane f.", "bahnhof", "zoo", "addiction"]
+tags: ["japan", "teishoku", "shinjuku", "toyoko", "kids", "epidemic", "haneda", "neon", "babsi", "christiane f", "bahnhof", "zoo", "addiction"]
 ---
 
 ![Nakano](img1.jpeg "A view of Nakano's Prefacture")
